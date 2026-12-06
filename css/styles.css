@@ -1,0 +1,119 @@
+/*HERO*/
+.imgHero {
+    max-height: 600px;
+    object-fit: cover;
+}
+
+/*TARJETAS*/
+.tarjeta {
+    position: relative;
+    background-color: var(--colorTarjeta);
+    color: var(--colorPrincipalLetra);
+    border: none;
+    cursor: pointer;
+    bottom: 0;
+    transition: bottom 1s;
+}
+
+.tarjeta:hover {
+    bottom: 1rem;
+}
+
+.etiqueta {
+    background-color: var(--colorSecundario);
+    color: var(--colorLetraSuave);
+    font-weight: normal;
+}
+
+.nota {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: var(--colorDestacar);
+    color: var(--colorSecundarioLetra);
+    font-weight: bold;
+    padding: 2px 8px;
+    border-radius: 100%;
+}
+
+.botonFav {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    border: none;
+    border-radius: 100%;
+    height: 2rem;
+    width: 2rem;
+    background: #ffffff;
+    color: var(--colorSecundarioLetra);
+}
+
+.activa {
+    color: var(--colorCorazon);
+}
+
+/*BOTONES DE GÉNERO*/
+.btnGenero {
+    color: var(--colorPrincipalLetra);
+    border: 1px solid var(--colorDestacar);
+    border-radius: 10px;
+}
+
+.btnGenero:hover {
+    color: var(--colorDestacar);
+    border-color: var(--colorDestacar);
+}
+
+.btnGenero.activo {
+    background-color: var(--colorDestacar);
+    color: var(--colorSecundarioLetra);
+    border-color: var(--colorDestacar);
+}
+
+/*MODAL*/
+.btnPrincipal {
+    margin-top: 1rem;
+    background-color: var(--colorDestacar);
+    color: var(--colorSecundarioLetra);
+    border: none;
+    font-weight: bold;
+}
+
+.btnPrincipal:hover {
+    background-color: var(--colorCorazon);
+    color: #ffffff;
+}
+
+.fondoModal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.fondoModal.abierto {
+    display: flex;
+}
+
+.contenidoModal {
+    position: relative;
+    background-color: var(--colorTarjeta);
+    width: 90%;
+    max-width: 800px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 2rem 1.5rem 1.5rem;
+    border-radius: 8px;
+}
+
+.btnCerrarModal {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: none;
+    border: none;
+    color: var(--colorPrincipalLetra);
+}
